@@ -1,0 +1,427 @@
+<!doctype html>
+<html lang="pl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>Pasożyty psów i kotów - zapobieganie i leczenie | ESCCAP Polska</title>
+<meta name="description" content="Stowarzyszenie ESCCAP Polska: przewodniki dla lekarzy weterynarii, ulotki i infografiki dla opiekunów zwierząt, baza wiedzy o pasożytach psów i kotów oraz chorobach odzwierzęcych.">
+<meta name="theme-color" content="#61222a">
+<link rel="icon" href="img/favicon.png" type="image/png">
+<link rel="preload" as="image" href="img/hero-m-760.webp" imagesrcset="img/hero-m-480.webp 480w, img/hero-m-760.webp 760w" imagesizes="100vw" media="(max-width:860px)" fetchpriority="high">
+<link rel="preload" as="image" href="img/hero-1280.webp" imagesrcset="img/hero-960.webp 960w, img/hero-1280.webp 1280w" imagesizes="100vw" media="(min-width:861px)" fetchpriority="high">
+<link rel="preload" as="font" type="font/woff2" href="fonts/manrope-rdzen.woff2" crossorigin>
+<link rel="preload" as="font" type="font/woff2" href="fonts/lora-rdzen.woff2" crossorigin>
+<style>
+@font-face{font-family:"Manrope";font-style:normal;font-weight:400 800;font-display:swap;src:url(fonts/manrope-rdzen.woff2) format("woff2");unicode-range:U+0020-007E,U+00A0,U+00A9,U+00AB,U+00B0,U+00B7,U+00BB,U+00D3,U+00D7,U+00F3,U+2013-2014,U+2018-2019,U+201C-201E,U+2022,U+2026,U+20AC}
+@font-face{font-family:"Manrope";font-style:normal;font-weight:400 800;font-display:swap;src:url(fonts/manrope-pl.woff2) format("woff2");unicode-range:U+0104-0107,U+0118-0119,U+0141-0144,U+015A-015B,U+0179-017C}
+@font-face{font-family:"Lora";font-style:normal;font-weight:400 700;font-display:swap;src:url(fonts/lora-rdzen.woff2) format("woff2");unicode-range:U+0020-007E,U+00A0,U+00A9,U+00AB,U+00B0,U+00B7,U+00BB,U+00D3,U+00D7,U+00F3,U+2013-2014,U+2018-2019,U+201C-201E,U+2022,U+2026}
+@font-face{font-family:"Lora";font-style:normal;font-weight:400 700;font-display:swap;src:url(fonts/lora-pl.woff2) format("woff2");unicode-range:U+0104-0107,U+0118-0119,U+0141-0144,U+015A-015B,U+0179-017C}
+@font-face{font-family:"Manrope-fb";src:local("Arial");size-adjust:104%;ascent-override:102%;descent-override:29%;line-gap-override:0%}
+@font-face{font-family:"Lora-fb";src:local("Georgia");size-adjust:104%;ascent-override:88%;descent-override:24%;line-gap-override:0%}
+:root{--bor:#61222a;--bor2:#4c1a21;--bor3:#3e151b;--blu:#588cb6;--blu2:#3f74a0;--ink:#1d1a1c;--mut:#55595f;--g:#f1f4f7;--line:#dde2e8;--hh:62px;--w:min(calc(100vw - 32px),1480px)}
+@media (min-width:861px){:root{--hh:84px;--w:min(90vw,1480px)}}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:var(--hh);-webkit-text-size-adjust:100%}
+body{margin:0;font-family:Manrope,"Manrope-fb",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;font-size:clamp(16px,.18vw + 15px,18.5px);line-height:1.62;color:var(--ink);background:#fff;overflow-x:hidden}
+img{display:block;max-width:100%;height:auto}
+a{color:inherit}
+h1,h2,h3{margin:0;font-family:Lora,"Lora-fb",Georgia,serif;font-weight:600;line-height:1.14;letter-spacing:-.005em}
+h2{font-size:clamp(29px,2.7vw,50px)}
+h3{font-size:clamp(19px,1.25vw,23px);line-height:1.25}
+p{margin:0}
+.wrap{width:var(--w);margin:0 auto}
+.skip{position:absolute;left:-999px}.skip:focus{left:16px;top:8px;z-index:99;background:#fff;padding:8px 12px}
+/* przycisk = kwadrat "PL" z logo: bordowy blok z blekitna podstawa */
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:54px;padding:0 28px;background:var(--bor);color:#fff;font-weight:700;font-size:1rem;text-decoration:none;border:0;border-bottom:5px solid var(--blu);cursor:pointer;transition:background .2s}
+.btn:hover{background:var(--bor2)}
+.btn.w{background:#fff;color:var(--bor)}
+.btn.w:hover{background:#f3eef0}
+.btn svg{width:18px;height:18px;flex:none}
+/* naglowek */
+.top{position:fixed;inset:0 0 auto;z-index:50;height:var(--hh);background:#fff;border-bottom:1px solid var(--line)}
+.top .wrap{height:100%;display:flex;align-items:center;justify-content:space-between;gap:24px}
+.logo img{height:36px;width:auto}
+@media (min-width:861px){.logo img{height:48px}}
+.nav{display:flex;align-items:center;gap:clamp(18px,1.8vw,34px)}
+.nav a{text-decoration:none;font-weight:600;font-size:.98rem;color:var(--ink)}
+.nav a:not(.btn):hover{color:var(--bor)}
+.nav a.on{color:var(--bor);box-shadow:inset 0 -3px 0 var(--blu)}
+.nav a.btn{color:#fff}.nav .btn{min-height:46px;padding:0 20px;font-size:.95rem}
+.burger{display:none}
+@media (max-width:1060px){
+ .burger{display:flex;flex-direction:column;justify-content:center;gap:6px;width:46px;height:46px;margin-right:-8px;padding:0 10px;background:none;border:0;cursor:pointer}
+ .burger i{display:block;height:2px;background:var(--bor);transition:transform .25s,opacity .2s}
+ .menu-open .burger i:nth-child(1){transform:translateY(8px) rotate(45deg)}
+ .menu-open .burger i:nth-child(2){opacity:0}
+ .menu-open .burger i:nth-child(3){transform:translateY(-8px) rotate(-45deg)}
+ .nav{position:fixed;inset:var(--hh) 0 auto;flex-direction:column;align-items:stretch;gap:0;background:#fff;padding:8px 16px 22px;border-bottom:5px solid var(--blu);transform:translateY(-8px);opacity:0;visibility:hidden;transition:opacity .2s,transform .2s,visibility 0s .2s}
+ .menu-open .nav{transform:none;opacity:1;visibility:visible;transition:opacity .2s,transform .2s}
+ .nav a:not(.btn){padding:14px 2px;border-bottom:1px solid var(--line);font-size:1.08rem}
+ .nav a.on{box-shadow:none}
+ .nav .btn{margin-top:18px;min-height:54px}
+}
+/* hero */
+.hero{position:relative;margin-top:var(--hh);display:flex;flex-direction:column;min-height:calc(100svh - var(--hh))}
+.hero picture{display:block;flex:1 1 auto;min-height:190px;position:relative}
+@media (max-width:860px){.hero .wrap{width:100%}}
+.hero picture img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 25%}
+.panel{position:relative;background:var(--bor);color:#fff;border-bottom:10px solid var(--blu);padding:24px 16px 26px}
+.panel h1{font-size:clamp(26px,7.4vw,34px)}
+.panel p{margin-top:14px;color:#f0e4e6;font-size:1rem;line-height:1.55}
+.panel .act{margin-top:24px;display:flex;flex-wrap:wrap;align-items:center;gap:14px 22px}
+.panel .tel{color:#fff;font-weight:700;text-decoration:none;white-space:nowrap}
+.panel .tel span{font-weight:500;color:#e4cfd3}
+@media (min-width:861px){
+ .hero{min-height:max(560px,calc(100svh - var(--hh)));justify-content:flex-end;align-items:stretch}
+ .hero picture{position:absolute;inset:0}
+ .hero picture img{object-position:30% 30%}
+ .hero .wrap{position:relative;display:flex;justify-content:flex-end;padding:clamp(40px,7vh,90px) 0}
+ .panel{width:min(600px,37%);padding:clamp(30px,2.8vw,52px)}
+ .panel h1{font-size:clamp(32px,2.6vw,50px)}
+ .panel p{font-size:1.08rem;max-width:34em}
+ .panel .act{margin-top:32px}
+}
+/* sekcje */
+.sec{padding:clamp(56px,7vw,120px) 0}
+.sec.g{background:var(--g)}
+.head{display:flex;flex-wrap:wrap;align-items:flex-end;justify-content:space-between;gap:16px 40px;margin-bottom:clamp(28px,3.4vw,54px)}
+.head p{max-width:40em;color:var(--mut);margin-top:14px}
+.head .arrows{display:none}
+@media (min-width:861px){.head .arrows{display:flex;gap:8px}}
+.arrows button{width:50px;height:50px;border:1px solid var(--line);background:#fff;color:var(--bor);cursor:pointer;display:grid;place-items:center}
+.arrows button:hover{border-color:var(--bor)}
+.arrows svg{width:20px;height:20px}
+/* dwie sciezki */
+.paths{display:grid;gap:44px}
+@media (min-width:861px){.paths{grid-template-columns:1fr 1fr;gap:clamp(32px,3vw,56px)}}
+.path figure{margin:0;position:relative;aspect-ratio:16/10;overflow:hidden;background:var(--g)}
+.path figure img{width:100%;height:100%;object-fit:cover}
+.path figure b{position:absolute;left:0;bottom:0;background:var(--bor);color:#fff;font:600 clamp(19px,1.5vw,25px)/1.2 Lora,"Lora-fb",Georgia,serif;padding:14px 22px 12px;border-bottom:5px solid var(--blu)}
+.path p{margin-top:20px;color:var(--mut)}
+.path ul{list-style:none;margin:18px 0 0;padding:0;border-top:1px solid var(--line)}
+.path li a{display:flex;justify-content:space-between;align-items:center;gap:16px;padding:13px 0;border-bottom:1px solid var(--line);text-decoration:none;font-weight:600}
+.path li a:hover{color:var(--bor)}
+.path li a span{color:var(--blu2);font-weight:500;font-size:.9rem;white-space:nowrap}
+/* stanowisko */
+.stan{background:var(--bor);color:#fff}
+.stan .wrap{display:grid;gap:40px;align-items:center}
+@media (min-width:961px){.stan .wrap{grid-template-columns:1.1fr .9fr;gap:clamp(40px,5vw,96px)}}
+.stan blockquote{margin:0;font:500 clamp(22px,2.3vw,40px)/1.3 Lora,"Lora-fb",Georgia,serif}
+.stan .src{margin-top:22px;color:#e4cfd3}
+.stan .act{margin-top:32px;display:flex;flex-wrap:wrap;gap:14px}
+.stan figure{margin:0;border:8px solid #fff;border-bottom-color:var(--blu);background:#fff}
+/* przewodniki: kwadraty PL */
+.row{display:flex;gap:clamp(14px,1.4vw,24px);overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;padding-bottom:4px;cursor:grab;-webkit-overflow-scrolling:touch}
+.row::-webkit-scrollbar{display:none}
+.row.drag{cursor:grabbing;scroll-snap-type:none}
+.row.drag a{pointer-events:none}
+.row>*{scroll-snap-align:start;flex:none}
+.gl{width:min(56vw,268px);text-decoration:none}
+.gl .sq{aspect-ratio:1;background:var(--bor);border-bottom:12px solid var(--blu);display:flex;flex-direction:column;justify-content:space-between;padding:18px 20px;color:#fff;transition:background .2s}
+.gl:hover .sq{background:var(--bor2)}
+.gl .sq b{font:500 clamp(56px,5vw,78px)/1 Manrope,"Manrope-fb",Arial,sans-serif;letter-spacing:-.02em}
+.gl .sq small{font-size:.85rem;color:#e4cfd3}
+.gl h3{margin-top:16px;font-size:1.06rem;font-family:Manrope,"Manrope-fb",Arial,sans-serif;font-weight:700;line-height:1.35}
+.gl span{display:block;margin-top:6px;color:var(--mut);font-size:.9rem}
+.more{margin-top:clamp(28px,3vw,44px);display:flex;flex-wrap:wrap;gap:14px 26px;align-items:center}
+.more p{color:var(--mut)}
+/* ulotki */
+.ul{display:grid;gap:44px}
+@media (min-width:961px){.ul{grid-template-columns:1fr 1fr 380px;gap:clamp(32px,3vw,56px)}}
+.ul h3{padding-bottom:14px;border-bottom:3px solid var(--bor)}
+.ul ol{list-style:none;margin:0;padding:0}
+.ul li a{display:flex;justify-content:space-between;align-items:baseline;gap:18px;padding:13px 0;border-bottom:1px solid var(--line);text-decoration:none}
+.ul li a:hover{color:var(--bor)}
+.ul li a span{flex:none;color:var(--blu2);font-size:.88rem;font-weight:600}
+.box{background:var(--g);padding:30px 28px 32px;border-bottom:8px solid var(--blu);align-self:start}
+.box h3{border:0;padding:0}
+.box p{margin-top:14px;color:var(--mut)}
+.box .btn{margin-top:24px;width:100%}
+/* wiedza */
+.cats{display:flex;flex-wrap:wrap;gap:10px 28px;margin:-6px 0 clamp(26px,3vw,44px);padding:0;list-style:none}
+.cats a{text-decoration:none;font-weight:600}
+.cats a:hover{color:var(--bor)}
+.cats span{color:var(--blu2);font-weight:500}
+.art{width:min(80vw,350px);text-decoration:none;background:#fff}
+.art figure{margin:0;aspect-ratio:4/3;overflow:hidden;background:#e7ebf0}
+.art figure img{width:100%;height:100%;object-fit:cover;transition:transform .5s}
+.art:hover figure img{transform:scale(1.04)}
+.art div{padding:20px 22px 24px;border-bottom:5px solid var(--blu)}
+.art small{color:var(--bor);font-weight:700;font-size:.85rem}
+.art h3{margin-top:8px}
+.art p{margin-top:10px;color:var(--mut);font-size:.95rem}
+/* o nas */
+.about{display:grid;gap:40px}
+@media (min-width:961px){.about{grid-template-columns:1.15fr .85fr;gap:clamp(40px,5vw,96px)}}
+.about .txt p+p{margin-top:16px}
+.about .txt p{color:var(--mut)}
+.about .txt p:first-of-type{color:var(--ink);font-size:1.12em}
+.media h3{padding-bottom:14px;border-bottom:3px solid var(--bor)}
+.media ul{list-style:none;margin:0;padding:0}
+.media li{padding:14px 0;border-bottom:1px solid var(--line)}
+.media li b{display:block}
+.media li span{color:var(--mut);font-size:.92rem}
+/* kontakt */
+.kont{display:grid;gap:44px}
+@media (min-width:961px){.kont{grid-template-columns:.85fr 1.15fr;gap:clamp(40px,5vw,96px)}}
+.dane address{font-style:normal;margin-top:22px;color:var(--mut)}
+.dane address b{color:var(--ink)}
+.dane ul{list-style:none;padding:0;margin:26px 0 0;border-top:1px solid var(--line)}
+.dane li{border-bottom:1px solid var(--line)}
+.dane li a{display:flex;align-items:center;gap:14px;padding:15px 0;text-decoration:none;font-weight:700;font-size:1.08rem}
+.dane li a:hover{color:var(--bor)}
+.dane li i{width:34px;height:34px;flex:none;background:var(--bor);border-bottom:4px solid var(--blu);display:grid;place-items:center}
+.dane li i svg{width:16px;height:16px;color:#fff}
+form{background:#fff;padding:clamp(24px,2.6vw,44px);border-bottom:8px solid var(--blu);display:grid;gap:16px}
+@media (min-width:600px){form{grid-template-columns:1fr 1fr}.f-full{grid-column:1/-1}}
+label{display:grid;gap:6px;font-weight:600;font-size:.94rem}
+input,textarea{font:inherit;font-weight:400;padding:13px 14px;border:1px solid #c5ccd5;background:#fff;color:var(--ink);border-radius:0;width:100%}
+input:focus,textarea:focus{outline:2px solid var(--blu);outline-offset:0;border-color:var(--blu)}
+textarea{min-height:130px;resize:vertical}
+.chk{display:flex;gap:12px;align-items:flex-start;font-weight:500}
+.chk input{width:20px;height:20px;margin:2px 0 0;accent-color:var(--bor);flex:none}
+form .btn{justify-self:start}
+.note{font-size:.88rem;color:var(--mut)}
+.ok{display:none;font-weight:700;color:var(--bor)}
+/* stopka */
+.foot{background:var(--bor3);color:#e9dcde;padding:clamp(44px,5vw,72px) 0 26px;font-size:.95rem}
+.foot .cols{display:grid;grid-template-columns:1fr 1fr;gap:30px 24px}
+@media (min-width:861px){.foot .cols{grid-template-columns:1.4fr 1fr 1fr 1fr}}
+.fmark{display:flex;align-items:center;gap:12px;font:600 1.25rem/1.2 Lora,"Lora-fb",Georgia,serif;color:#fff}
+.fmark i{font:600 .95rem/1 Manrope,"Manrope-fb",Arial,sans-serif;font-style:normal;background:#fff;color:var(--bor3);padding:8px 8px 5px;border-bottom:4px solid var(--blu)}
+.foot .c1{grid-column:1/-1}
+@media (min-width:861px){.foot .c1{grid-column:auto}}
+.foot .c1 p{margin-top:14px;max-width:26em}
+.foot h4{margin:0 0 12px;color:#fff;font-size:1rem}
+.foot ul{list-style:none;margin:0;padding:0}
+.foot li{margin:7px 0}
+.foot a{text-decoration:none}
+.foot a:hover{color:#fff;text-decoration:underline}
+.foot .bot{margin-top:40px;padding-top:20px;border-top:1px solid rgba(255,255,255,.16);display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:14px;font-size:.88rem;color:#cdb8bc}
+
+.wylinka-badge{display:inline-flex;align-items:center;gap:.4em;color:inherit;text-decoration:none;font-size:.875em;line-height:1;opacity:.85}
+.wylinka-badge:hover,.wylinka-badge:focus-visible{opacity:1}
+.wylinka-badge:focus-visible{outline:2px solid currentColor;outline-offset:3px;border-radius:2px}
+.wylinka-badge svg{width:18px;height:18px;flex:none;overflow:visible}
+.wylinka-badge b{font-weight:600}
+.wylinka-badge .wy-old{opacity:.45;transform-origin:40px 30px;transition:transform .32s cubic-bezier(.3,.7,.4,1),opacity .32s ease-out}
+.wylinka-badge .wy-pod{opacity:0;transition:opacity .2s ease-out .08s}
+.wylinka-badge:hover .wy-old,.wylinka-badge:focus-visible .wy-old{transform:translate(9px,7px) rotate(9deg);opacity:0}
+.wylinka-badge:hover .wy-pod,.wylinka-badge:focus-visible .wy-pod{opacity:1}
+@media (prefers-reduced-motion:reduce){.wylinka-badge .wy-old,.wylinka-badge .wy-pod{transition:none}.wylinka-badge:hover .wy-old,.wylinka-badge:focus-visible .wy-old{transform:none;opacity:.45}.wylinka-badge:hover .wy-pod,.wylinka-badge:focus-visible .wy-pod{opacity:0}}
+
+
+</style>
+</head>
+<body>
+<a class="skip" href="#tresc">Przejdź do treści</a>
+<header class="top">
+ <div class="wrap">
+  <a class="logo" href="#" aria-label="ESCCAP Polska, strona główna"><img src="img/logo-440.webp" srcset="img/logo-440.webp 440w, img/logo-880.webp 880w" sizes="200px" width="440" height="107" alt="ESCCAP Polska - Polska Rada Konsultacyjna ds. Parazytoz Zwierząt Towarzyszących"></a>
+  <button class="burger" aria-label="Menu" aria-expanded="false" aria-controls="nav"><i></i><i></i><i></i></button>
+  <nav class="nav" id="nav">
+   <a href="#" class="on">Strona główna</a>
+   <a href="#wiedza">Baza wiedzy</a>
+   <a href="#przewodniki">Dla lekarzy weterynarii</a>
+   <a href="#ulotki">Dla opiekunów</a>
+   <a href="#o-nas">O nas</a>
+   <a href="#kontakt">Kontakt</a>
+   <a class="btn" href="#przewodniki">Do pobrania</a>
+  </nav>
+ </div>
+</header>
+
+<main id="tresc">
+<section class="hero">
+ <picture>
+  <source media="(max-width:860px)" srcset="img/hero-m-480.webp 480w, img/hero-m-760.webp 760w" sizes="100vw">
+  <img src="img/hero-1280.webp" srcset="img/hero-640.webp 640w, img/hero-960.webp 960w, img/hero-1280.webp 1280w" sizes="100vw" width="1280" height="854" alt="Lekarka weterynarii bada kota stetoskopem" fetchpriority="high">
+ </picture>
+ <div class="wrap">
+  <div class="panel">
+   <h1>Pasożyty psów i kotów - zapobieganie dopasowane do zwierzęcia</h1>
+   <p>Nie chemia w ciemno, tylko ochrona dobrana do trybu życia zwierzęcia i ryzyka zarażenia. Przewodniki dla lekarzy weterynarii i ulotki dla opiekunów psów i kotów.</p>
+   <div class="act">
+    <a class="btn w" href="#przewodniki">Przewodniki i ulotki</a>
+    <a class="tel" href="tel:+48226978968"><span>tel.</span> 22 697 89 68</a>
+   </div>
+  </div>
+ </div>
+</section>
+
+<section class="sec" id="dla-kogo">
+ <div class="wrap">
+  <div class="head"><div><h2>Wiedza dla dwóch stron gabinetu</h2><p>Lekarz weterynarii dostaje zalecenia oparte na badaniach, a opiekun psa czy kota wie, po co jest odrobaczanie i jak chronić zwierzę przed kleszczami.</p></div></div>
+  <div class="paths">
+   <article class="path">
+    <figure><img src="img/mikro-720.webp" srcset="img/mikro-420.webp 420w, img/mikro-720.webp 720w" sizes="(min-width:861px) 45vw, 100vw" width="720" height="704" alt="Protoskoleks tasiemca pod mikroskopem, skala 50 µm" loading="lazy"><b>Lekarze weterynarii</b></figure>
+    <p>Polskie wersje przewodników ESCCAP, tabele leków przeciwpasożytniczych i materiały z konferencji. Przychodniom wysyłamy nieodpłatnie pakiety ulotek dla klientów.</p>
+    <ul>
+     <li><a href="#przewodniki">Przewodniki GL1-GL9 <span>PDF</span></a></li>
+     <li><a href="#stanowisko">Tabele leków <span>wersja 05.2026</span></a></li>
+     <li><a href="#kontakt">Zamów ulotki do przychodni <span>bezpłatnie</span></a></li>
+    </ul>
+   </article>
+   <article class="path">
+    <figure><img src="img/pies-kot-1024.webp" srcset="img/pies-kot-600.webp 600w, img/pies-kot-1024.webp 1024w" sizes="(min-width:861px) 45vw, 100vw" width="1024" height="768" alt="Szczeniak i kot na trawie" loading="lazy"><b>Opiekunowie psów i kotów</b></figure>
+    <p>Ulotki i infografiki napisane prostym językiem: jak często odrobaczać, jak chronić zwierzę przed kleszczami, czym grozi toksoplazmoza i toksokaroza.</p>
+    <ul>
+     <li><a href="#ulotki">Ulotki i infografiki <span>PDF</span></a></li>
+     <li><a href="#wiedza">Artykuły "Ekspert radzi" <span>19 tekstów</span></a></li>
+     <li><a href="#wiedza">Choroby odzwierzęce <span>11 tekstów</span></a></li>
+    </ul>
+   </article>
+  </div>
+ </div>
+</section>
+
+<section class="sec stan" id="stanowisko">
+ <div class="wrap">
+  <div>
+   <blockquote>"Aktualne zalecenia ESCCAP nie promują bezrefleksyjnego podawania chemii w ciemno, lecz zapobieganie dostosowane do warunków życia zwierzęcia, ryzyka ekspozycji w środowisku i zarażenia."</blockquote>
+   <p class="src">Stanowisko ESCCAP Polska</p>
+   <div class="act">
+    <a class="btn w" href="#stanowisko">Przeczytaj całe stanowisko</a>
+    <a class="btn" href="#stanowisko" style="background:var(--bor2)">Tabele leków</a>
+   </div>
+  </div>
+  <figure><img src="img/plakat-1024.webp" srcset="img/plakat-600.webp 600w, img/plakat-1024.webp 1024w" sizes="(min-width:961px) 38vw, 100vw" width="1024" height="704" alt="Plakat ESCCAP Polska: Wszystko o pasożytach i metodach ich zwalczania" loading="lazy"></figure>
+ </div>
+</section>
+
+<section class="sec g" id="przewodniki">
+ <div class="wrap">
+  <div class="head"><div><h2>Przewodniki ESCCAP dla lekarzy weterynarii</h2><p>Polskie wersje europejskich zaleceń, aktualizowane razem z wersjami ESCCAP. Przy każdym przewodniku data wydania.</p></div>
+   <div class="arrows" data-for="r-gl"><button aria-label="Poprzednie"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M15 5l-7 7 7 7"/></svg></button><button aria-label="Następne"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 5l7 7-7 7"/></svg></button></div></div>
+  <div class="row" id="r-gl">
+   <a class="gl" href="#przewodniki"><div class="sq"><small>Przewodnik</small><b>GL1</b></div><h3>Odrobaczanie psów i kotów</h3><span>wersja 05.2026</span></a>
+   <a class="gl" href="#przewodniki"><div class="sq"><small>Przewodnik</small><b>GL2</b></div><h3>Grzybice skórne u psów i kotów</h3><span>wersja 05.2026</span></a>
+   <a class="gl" href="#przewodniki"><div class="sq"><small>Przewodnik</small><b>GL3</b></div><h3>Zwalczanie pasożytów zewnętrznych u psów i kotów</h3><span>wersja 04.2023</span></a>
+   <a class="gl" href="#przewodniki"><div class="sq"><small>Przewodnik</small><b>GL4</b></div><h3>Diagnostyka parazytologiczna u kotów, psów i koniowatych</h3><span>wersja 11.2022</span></a>
+   <a class="gl" href="#przewodniki"><div class="sq"><small>Przewodnik</small><b>GL5</b></div><h3>Zwalczanie chorób przenoszonych przez wektory u psów i kotów</h3><span>wersja 12.2024</span></a>
+   <a class="gl" href="#przewodniki"><div class="sq"><small>Przewodnik</small><b>GL6</b></div><h3>Zwalczanie pierwotniaków jelitowych u psów i kotów</h3><span>wersja 04.2026</span></a>
+   <a class="gl" href="#przewodniki"><div class="sq"><small>Przewodnik</small><b>GL7</b></div><h3>Zwalczanie inwazji pasożytniczych i zakażeń grzybiczych małych ssaków domowych</h3><span>wersja 07.2017</span></a>
+   <a class="gl" href="#przewodniki"><div class="sq"><small>Przewodnik</small><b>GL8</b></div><h3>Leczenie i zwalczanie inwazji pasożytów żołądkowo-jelitowych u koni</h3><span>wersja 06.2021</span></a>
+   <a class="gl" href="#przewodniki"><div class="sq"><small>Przewodnik</small><b>GL9</b></div><h3>Zwalczanie pasożytów u zwierząt podróżujących i przywożonych z zagranicy</h3><span>wersja 06.2026</span></a>
+  </div>
+  <div class="more"><a class="btn" href="#przewodniki">Wszystkie materiały do pobrania</a><p>Także skrócone przewodniki, cykle rozwojowe pasożytów, prezentacje dla szkół i przedszkoli.</p></div>
+ </div>
+</section>
+
+<section class="sec" id="ulotki">
+ <div class="wrap">
+  <div class="head"><div><h2>Ulotki i infografiki dla opiekunów</h2><p>Do wydrukowania w przychodni albo wysłania klientowi po wizycie.</p></div></div>
+  <div class="ul">
+   <div>
+    <h3>Ulotki</h3>
+    <ol>
+     <li><a href="#ulotki">Dlaczego należy chronić zwierzęta przed pasożytami zewnętrznymi? <span>04.2026</span></a></li>
+     <li><a href="#ulotki">Niebezpieczne kleszcze. Jak się przed nimi chronić? <span>04.2026</span></a></li>
+     <li><a href="#ulotki">Jak często należy odrobaczać zwierzęta? <span>04.2026</span></a></li>
+     <li><a href="#ulotki">Toksoplazmoza. Jak jej zapobiegać? <span>04.2026</span></a></li>
+     <li><a href="#ulotki">Toksokaroza, niebezpieczna choroba odzwierzęca <span>04.2026</span></a></li>
+    </ol>
+   </div>
+   <div>
+    <h3>Infografiki</h3>
+    <ol>
+     <li><a href="#ulotki">Przywóz i adopcja psów z zagranicy <span>05.2026</span></a></li>
+     <li><a href="#ulotki">Jak chronić zwierzęta przed pasożytami <span>04.2026</span></a></li>
+     <li><a href="#ulotki">Schemat odrobaczania psów <span>09.2025</span></a></li>
+     <li><a href="#ulotki">Schemat odrobaczania kotów <span>09.2025</span></a></li>
+     <li><a href="#ulotki">Żywienie oparte na surowym mięsie <span>04.2026</span></a></li>
+     <li><a href="#ulotki">Jakie pasożyty zagrażają nam i naszym zwierzętom <span>08.2026</span></a></li>
+    </ol>
+   </div>
+   <aside class="box">
+    <h3>Pakiet ulotek dla przychodni</h3>
+    <p>Na zamówienie przychodni weterynaryjnych wysyłamy nieodpłatnie pakiet ulotek i materiałów informacyjnych dla klientów.</p>
+    <a class="btn" href="#kontakt">Zamów pakiet</a>
+   </aside>
+  </div>
+ </div>
+</section>
+
+<section class="sec g" id="wiedza">
+ <div class="wrap">
+  <div class="head"><div><h2>Baza wiedzy o pasożytach</h2><p>89 artykułów ekspertów ESCCAP, uporządkowanych według grup pasożytów i tematów.</p></div>
+   <div class="arrows" data-for="r-art"><button aria-label="Poprzednie"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M15 5l-7 7 7 7"/></svg></button><button aria-label="Następne"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 5l7 7-7 7"/></svg></button></div></div>
+  <ul class="cats">
+   <li><a href="#wiedza">Dla profesjonalistów <span>27</span></a></li>
+   <li><a href="#wiedza">Cykle życiowe pasożytów <span>20</span></a></li>
+   <li><a href="#wiedza">Pasożyty wewnętrzne <span>19</span></a></li>
+   <li><a href="#wiedza">Ekspert radzi <span>19</span></a></li>
+   <li><a href="#wiedza">Choroby odzwierzęce <span>11</span></a></li>
+   <li><a href="#wiedza">Pasożyty zewnętrzne <span>7</span></a></li>
+  </ul>
+  <div class="row" id="r-art">
+   <a class="art" href="#wiedza"><figure><img src="img/mikro-420.webp" width="420" height="411" alt="Protoskoleks tasiemca Echinococcus pod mikroskopem" loading="lazy"></figure><div><small>Choroby odzwierzęce</small><h3>Bąblowica wielojamowa</h3><p>Jedna z najniebezpieczniejszych chorób odzwierzęcych.</p></div></a>
+   <a class="art" href="#wiedza"><figure><img src="img/kleszcz-640.webp" width="640" height="414" alt="Kleszcz na liściu" loading="lazy"></figure><div><small>Ekspert radzi</small><h3>Kleszcze: zagrożenia i zapobieganie</h3><p>Co powinniśmy o nich wiedzieć i jak się przed nimi ustrzec.</p></div></a>
+   <a class="art" href="#wiedza"><figure><img src="img/f1-640.webp" width="640" height="426" alt="Bolid na torze" loading="lazy"></figure><div><small>Ekspert radzi</small><h3>Szybkość zwalczania kleszczy jest ważna</h3><p>Dlaczego czas działania leku ma znaczenie w profilaktyce chorób odkleszczowych.</p></div></a>
+   <a class="art" href="#wiedza"><figure><img src="img/tabletka-250.webp" width="250" height="329" alt="Tabletka na dłoni" loading="lazy"></figure><div><small>Ekspert radzi</small><h3>Krople, spray, obroża czy tabletka?</h3><p>Jak skutecznie zabezpieczyć zwierzę przed kleszczami i czym się kierować.</p></div></a>
+   <a class="art" href="#wiedza"><figure><img src="img/spoton-314.webp" width="314" height="200" alt="Podawanie preparatu spot-on na kark psa" loading="lazy"></figure><div><small>Dla profesjonalistów</small><h3>Spot-ony: przyczyny słabszego działania</h3><p>Skąd biorą się niepowodzenia profilaktyki przeciwkleszczowej u psów i kotów.</p></div></a>
+   <a class="art" href="#wiedza"><figure><img src="img/obroza-444.webp" width="444" height="506" alt="Zakładanie obroży przeciwkleszczowej" loading="lazy"></figure><div><small>Dla profesjonalistów</small><h3>Obroże przeciwkleszczowe</h3><p>Główne przyczyny obniżonego działania i jak ich uniknąć.</p></div></a>
+   <a class="art" href="#wiedza"><figure><img src="img/trojan-358.webp" width="358" height="283" alt="Ilustracja konia trojańskiego" loading="lazy"></figure><div><small>Zagadnienia</small><h3>Pies trojański, czyli co łączy podróże i pasożyty?</h3><p>Pies na wakacjach za granicą może przywieźć nieznane u nas pasożyty.</p></div></a>
+  </div>
+ </div>
+</section>
+
+<section class="sec" id="o-nas">
+ <div class="wrap about">
+  <div class="txt">
+   <h2>O Stowarzyszeniu ESCCAP Polska</h2>
+   <p style="margin-top:24px">ESCCAP Polska działa pod egidą ESCCAP, Europejskiej Rady ds. Parazytoz Zwierząt Towarzyszących, niezależnej organizacji non-profit.</p>
+   <p>Naszymi członkami są lekarze medycyny, specjaliści chorób zakaźnych i pasożytniczych, oraz lekarze weterynarii specjalizujący się w parazytologii. Przygotowujemy polskojęzyczne wersje przewodników dla lekarzy weterynarii i ulotki o zwalczaniu pasożytów dla właścicieli zwierząt.</p>
+   <p>Chcemy Polski, w której pasożyty zwierząt towarzyszących nie zagrażają zdrowiu i komfortowi życia ludzi i zwierząt.</p>
+  </div>
+  <div class="media">
+   <h3>Nasi eksperci w mediach</h3>
+   <ul>
+    <li><b>Choroby pasożytnicze</b><span>dr n. wet. Maciej Klockiewicz, Polskie Radio dla Ciebie</span></li>
+    <li><b>Choroby odzwierzęce: profilaktyka, objawy, leczenie</b><span>dr n. wet. Maciej Klockiewicz, Polskie Radio</span></li>
+    <li><b>Inwazja kleszczy i komarów. Jak uchronić psa?</b><span>dr n. wet. Maciej Klockiewicz, Polskie Radio</span></li>
+   </ul>
+  </div>
+ </div>
+</section>
+
+<section class="sec g" id="kontakt">
+ <div class="wrap kont">
+  <div class="dane">
+   <h2>Kontakt</h2>
+   <address><b>Stowarzyszenie ESCCAP Polska</b><br>Polska Rada Konsultacyjna ds. Parazytoz Zwierząt Towarzyszących<br>al. Jerozolimskie 85 lok. 21, 02-001 Warszawa</address>
+   <ul>
+    <li><a href="tel:+48226978968"><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M5 3h4l2 5-2.5 1.5a11 11 0 006 6L16 13l5 2v4a2 2 0 01-2 2A16 16 0 013 5a2 2 0 012-2"/></svg></i>22 697 89 68</a></li>
+    <li><a href="#kontakt"><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M3 5h18v14H3zM3 6l9 7 9-7"/></svg></i>wiedza@esccap.pl</a></li>
+   </ul>
+  </div>
+  <form id="f" novalidate>
+   <label>Imię i nazwisko<input name="n" autocomplete="name"></label>
+   <label>E-mail<input name="e" type="email" autocomplete="email"></label>
+   <label class="f-full">Przychodnia i adres (przy zamówieniu ulotek)<input name="p"></label>
+   <label class="f-full">Wiadomość<textarea name="m"></textarea></label>
+   <label class="chk f-full"><input type="checkbox" name="u"> Zamawiam bezpłatny pakiet ulotek dla przychodni</label>
+   <button class="btn" type="submit">Wyślij wiadomość</button>
+   <p class="note f-full">Podgląd: formularz nie wysyła jeszcze wiadomości.</p>
+   <p class="ok f-full" role="status">Dziękujemy. W docelowej stronie wiadomość trafi na wiedza@esccap.pl.</p>
+  </form>
+ </div>
+</section>
+</main>
+
+<footer class="foot">
+ <div class="wrap">
+  <div class="cols">
+   <div class="c1"><div class="fmark">ESCCAP Polska <i>PL</i></div><p>Polska Rada Konsultacyjna ds. Parazytoz Zwierząt Towarzyszących. Wiedza o zapobieganiu i leczeniu chorób pasożytniczych.</p></div>
+   <div><h4>Materiały</h4><ul><li><a href="#przewodniki">Przewodniki</a></li><li><a href="#ulotki">Ulotki</a></li><li><a href="#stanowisko">Tabele leków</a></li></ul></div>
+   <div><h4>Wiedza</h4><ul><li><a href="#wiedza">Baza wiedzy</a></li><li><a href="#o-nas">O nas</a></li><li><a href="#o-nas">Media</a></li></ul></div>
+   <div><h4>Kontakt</h4><ul><li><a href="tel:+48226978968">22 697 89 68</a></li><li><a href="#kontakt">wiedza@esccap.pl</a></li><li>Warszawa</li></ul></div>
+  </div>
+  <div class="bot"><span>© 2026 Stowarzyszenie ESCCAP Polska</span><a class="wylinka-badge" href="https://wylinka.pl/?utm_source=esccap.pl&amp;utm_medium=stopka&amp;utm_campaign=wykonanie" rel="noopener" title="Strona wykonana przez Wylinka"><svg viewBox="0 0 64 64" aria-hidden="true" focusable="false" fill="currentColor"><path d="M9.8 22.8l-1.2-7.9 2.2-3.7 15.5 4.6-.5 1.5-7.2 5.5 4.7 15.6 5-15.6 7 0 4.1 12.7-4.2-.9-2.6 1.8-.8-2.2-5.3 15.6-4.3 0 .4 .2-2.1 2.8-1.3-1.1 1.1-1.4-3.1 .2-.1-1.7 2.2-.1-5.7-16.5-4.8 .6-.8 3.1 0 .5-.3 .5 .8 2.2-1.6 .5-.4-1.3-.8 1.6-1.5-.8 .8-1.6-1.4 .6-.6-1.6 2.3-.8 .2-.4 1.3-4.8 5.9-.8-2.4-6.9zM15.2 13.7l-.1-.4-.4 .8-.1 .8 .1 1 .1 .4 .3 .7 .3-.9 .1-.7 0-.8z"/><path class="wy-pod" d="M37.1 49.8l-4.5-13.3 2.6-1.8 4.2 .9 .9 2.8 3-9.7 0-.5 .1-.8 3.2-8.4 .5-1 .6-1 .9-1.1 1.3-1 1.1-.7 1.4-.5 1.4-.3 .7 0 .9 0 1.2 .3 1.4 .6 .8 .5 .7 .7 .6 .7 .5 .9 .3 .9 .1 .9 0 .8-.2 .9-.5 .9-.5 .6-.7 .5-.7 .3-.1-.1 0-.1 .5-.5 .3-.7 .2-.5 0-.6-.1-.6-.3-.7-.4-.5-.4-.4-.5-.3-.6-.3-.7 0-.7 .1-.6 .1-.5 .4-.5 .5-.3 .5-.2 .7-.1 1.5-1.4 5.1-.8 3.3-.3 .7-.5 .7-6 17.5 1.9 .1-.1 1.7-3.1-.2 1.1 1.4-1.3 1.1-2.1-2.8 .4-.2z"/><path class="wy-old" d="M40.8 50l.4-.2-4.1 0-4.2-12.5 2.5-1.7 4.3 .9 .6 1.9 .6-1.6 0-.3 2.4-7.8 0-.5 .1-.8 3.2-8.4 .4-.8 .6-.9 .9-1.2 .9-.9 1.3-.8 1.4-.6 1.2-.3 1.4-.1 1.3 .1 .6 .2 .8 .3 1.1 .6 .9 .7 .7 .9 .5 .9 .3 .9 .1 1.1-.1 .9-.3 .9-.4 .7-.6 .7-.6 .4-.6 .2-.1-.1 0-.1 .5-.5 .3-.7 .2-.5 0-.5-.1-.6-.2-.6-.3-.5-.4-.5-.5-.3-.6-.3-.7-.1-.6 0-.6 .1-.6 .3-.6 .5-.3 .4-.2 .5-.1 .5-.1 1.5-1.4 5.1-.8 3.3-.3 .7-.5 .7-6 17.5 1.9 .1-.1 1.7-3.1-.2 1.1 1.4-1.3 1.1zM49.6 17.1l.6 1.7-1.5 1.9 .4 .4 1.8-2.1-.7-2.1zM48.1 28.3l.5 1.8-1.7 1.8 .4 .4 1.9-2-.6-2.2zM37.9 41.7l1.7-1.5-.4-.4-1.7 1.4zM42.6 38.7l-1.5 2.8 1.1 2-1.3 2.6 .5 .2 1.5-2.8-1.1-2 1.4-2.5z"/></svg><span>wykonanie: <b>Wylinka</b></span></a>
+</div>
+ </div>
+</footer>
+<script src="app.js" defer></script>
+</body>
+</html>
