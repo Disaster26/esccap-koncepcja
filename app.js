@@ -16,6 +16,18 @@ d.querySelectorAll('.arrows').forEach(function(a){
  bs[0].addEventListener('click',function(){r.scrollBy({left:-step()*2,behavior:'smooth'})});
  bs[1].addEventListener('click',function(){r.scrollBy({left:step()*2,behavior:'smooth'})});
 });
-var f=d.getElementById('f');
-f.addEventListener('submit',function(e){e.preventDefault();f.querySelector('.ok').style.display='block'});
+// filtr kategorii w bazie wiedzy
+var fl=d.querySelector('.filtr');
+if(fl){
+ var bt=fl.querySelectorAll('button'),items=d.querySelectorAll('#lista .art');
+ function ustaw(k){
+  bt.forEach(function(x){x.classList.toggle('on',x.dataset.f===k)});
+  items.forEach(function(it){it.hidden=!!k&&(' '+it.dataset.k+' ').indexOf(' '+k+' ')<0});
+ }
+ bt.forEach(function(x){x.addEventListener('click',function(){ustaw(x.dataset.f);try{history.replaceState(null,'',x.dataset.f?'?k='+x.dataset.f:location.pathname)}catch(e){}})});
+ var m=location.search.match(/[?&]k=([\w-]+)/);if(m)ustaw(m[1]);
+}
+d.querySelectorAll('form').forEach(function(f){
+ f.addEventListener('submit',function(e){e.preventDefault();f.querySelector('.ok').style.display='block'});
+});
 })();
