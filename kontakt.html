@@ -256,6 +256,13 @@ form .btn{justify-self:start}
 .mapy .txt{max-width:860px}.mapy .txt p{margin-top:14px}.mapy .btn{margin-top:10px}
 .tresc figcaption{font-size:.92em;color:var(--mut);text-align:center;margin:-12px auto 28px;max-width:730px}
 .pl li a b.t{font-weight:inherit}
+/* partnerzy (Kontakt) */
+.partnerzy{list-style:none;margin:32px 0 0;padding:0;display:grid;grid-template-columns:repeat(2,1fr);gap:12px}
+@media (min-width:640px){.partnerzy{grid-template-columns:repeat(3,1fr);gap:16px}}
+@media (min-width:1100px){.partnerzy{grid-template-columns:repeat(5,1fr)}}
+.partnerzy a{display:flex;align-items:center;justify-content:center;height:104px;padding:16px 18px;background:#fff;border:1px solid var(--line);transition:border-color .2s,box-shadow .2s}
+.partnerzy a:hover{border-color:var(--blu);box-shadow:0 6px 18px rgba(0,0,0,.06)}
+.partnerzy img{max-height:48px;max-width:100%;width:auto;height:auto;object-fit:contain}
 
 </style>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"NGO","name":"Stowarzyszenie ESCCAP Polska","alternateName":"Polska Rada Konsultacyjna ds. Parazytoz Zwierząt Towarzyszących","url":"https://www.esccap.pl/","email":"wiedza@esccap.pl","address":{"@type":"PostalAddress","streetAddress":"al. Jerozolimskie 85 lok. 21","postalCode":"02-001","addressLocality":"Warszawa","addressCountry":"PL"},"sameAs":["https://www.facebook.com/ESCCAPpolska"]}</script>
@@ -292,6 +299,12 @@ form .btn{justify-self:start}
    <p class="note f-full">Podgląd: formularz nie wysyła jeszcze wiadomości.</p>
    <p class="ok f-full" role="status">Dziękujemy. Na docelowej stronie wiadomość trafi na wiedza@esccap.pl.</p>
   </form>
+ </div>
+</section><section class="sec" id="partnerzy">
+ <div class="wrap">
+  <h2>Nasi partnerzy</h2>
+  <p class="mut" style="margin-top:12px">Firmy, które wspierają działalność Stowarzyszenia ESCCAP Polska.</p>
+  <ul class="partnerzy"><li><a href="https://www.boehringer-ingelheim.pl/" target="_blank" rel="noopener" title="Boehringer Ingelheim"><img src="img/partnerzy/boehringer-ingelheim.webp" width="462" height="140" alt="Boehringer Ingelheim" loading="lazy" decoding="async"></a></li><li><a href="https://www.msd-animal-health.pl/" target="_blank" rel="noopener" title="MSD Animal Health"><img src="img/partnerzy/msd.webp" width="397" height="140" alt="MSD Animal Health" loading="lazy" decoding="async"></a></li><li><a href="https://www.zoetis.com.pl/" target="_blank" rel="noopener" title="Zoetis"><img src="img/partnerzy/zoetis.webp" width="371" height="140" alt="Zoetis" loading="lazy" decoding="async"></a></li><li><a href="https://www.vet-agro.pl/" target="_blank" rel="noopener" title="Vet-Agro"><img src="img/partnerzy/vet-agro.webp" width="540" height="140" alt="Vet-Agro" loading="lazy" decoding="async"></a></li><li><a href="https://www.livisto.pl/pl/livisto/" target="_blank" rel="noopener" title="Livisto"><img src="img/partnerzy/livisto.webp" width="181" height="140" alt="Livisto" loading="lazy" decoding="async"></a></li><li><a href="https://www.vetoquinol.pl/" target="_blank" rel="noopener" title="Vetoquinol"><img src="img/partnerzy/vetoquinol.webp" width="227" height="93" alt="Vetoquinol" loading="lazy" decoding="async"></a></li><li><a href="https://www.virbac.pl/" target="_blank" rel="noopener" title="Virbac"><img src="img/partnerzy/virbac.webp" width="263" height="127" alt="Virbac" loading="lazy" decoding="async"></a></li><li><a href="https://vetexpert.pl/" target="_blank" rel="noopener" title="VetExpert"><img src="img/partnerzy/vetexpert.webp" width="255" height="140" alt="VetExpert" loading="lazy" decoding="async"></a></li><li><a href="https://mojzdrowyfutrzak.elanco.com/pl" target="_blank" rel="noopener" title="Elanco"><img src="img/partnerzy/elanco.webp" width="283" height="140" alt="Elanco" loading="lazy" decoding="async"></a></li></ul>
  </div>
 </section>
 </main>
